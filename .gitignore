@@ -49,3 +49,9 @@ example
 # generated native folders
 /ios
 /android
+# Firebase / FCM — this repository is public, so neither of these belongs in it.
+# The service account key lets its holder send push as this project.
+# google-services.json carries the Android API key: not confidential (it ships
+# inside every APK) but harvestable from a public repo, so EAS supplies it as a
+# secret file variable instead — see app.config.js.
+google-services.json
